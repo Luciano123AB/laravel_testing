@@ -11,7 +11,12 @@ class MainController extends Controller
         return "Olá Mundo!";
     }
 
-    public function showHash(): string {
-        return MainOperations::generateHash();
+    public function showHash($numchars = 32): void {
+        echo "<p>Tamanho padrão: " . MainOperations::generateHash() . "</p>";
+        echo "<p>16 caracteres: " . MainOperations::generateHash(16) . "</p>";
+        echo "<p>32 caracteres: " . MainOperations::generateHash(32) . "</p>";
+        echo "<p>42 caracteres: " . MainOperations::generateHash(42) . "</p>";
+
+        echo "<p>Parâmetro da rota: " . MainOperations::generateHash($numchars) . "</p>";
     }
 }
