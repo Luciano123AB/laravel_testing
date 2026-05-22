@@ -3,9 +3,9 @@
 test('example', function () {
 
     //Primeira versão:
-    // $value = true;
+    $value = true;
     //Segunda versão:
-    $value = false;
+    // $value = false;
 
     expect($value)->toBeTrue();
 });
